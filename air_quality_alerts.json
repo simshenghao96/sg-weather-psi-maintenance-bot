@@ -1,19 +1,19 @@
 {
   "pm25": {
-    "timestamp": "2026-12-14T06:00:00+08:00",
+    "timestamp": "2026-12-14T07:00:00+08:00",
     "values": {
-      "north": 5,
+      "north": 8,
       "south": 7,
-      "east": 12,
+      "east": 5,
       "west": 12,
-      "central": 5
+      "central": 9
     }
   },
   "psi": {
-    "timestamp": "2026-12-14T06:00:00+08:00",
+    "timestamp": "2026-12-14T07:00:00+08:00",
     "values": {
-      "north": 30,
-      "south": 29,
+      "north": 31,
+      "south": 28,
       "east": 34,
       "west": 43,
       "central": 37
